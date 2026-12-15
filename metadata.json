@@ -1,0 +1,8 @@
+{
+  "name": "Remix Aotearoa Career Portfolio",
+  "description": "Clean, modern, recruiter-friendly personal portfolio web application tailored for applying to roles in New Zealand, with centralized editable content and live customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
